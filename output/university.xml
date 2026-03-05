@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<university>
+	<name>Fumie</name>
+	<location>Malolos</location>
+	<ranking>5th</ranking>
+	<totalStudents>300</totalStudents>
+	<tuitionFee>5000</tuitionFee>
+</university>
